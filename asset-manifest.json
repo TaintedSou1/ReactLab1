@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ReactLab1/static/css/main.748ad0d3.css",
+    "main.js": "/ReactLab1/static/js/main.aa30dd8a.js",
+    "static/js/453.08b6d94c.chunk.js": "/ReactLab1/static/js/453.08b6d94c.chunk.js",
+    "index.html": "/ReactLab1/index.html",
+    "main.748ad0d3.css.map": "/ReactLab1/static/css/main.748ad0d3.css.map",
+    "main.aa30dd8a.js.map": "/ReactLab1/static/js/main.aa30dd8a.js.map",
+    "453.08b6d94c.chunk.js.map": "/ReactLab1/static/js/453.08b6d94c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.748ad0d3.css",
+    "static/js/main.aa30dd8a.js"
+  ]
+}
